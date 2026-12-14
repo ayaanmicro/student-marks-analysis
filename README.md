@@ -2,7 +2,7 @@
 
 An interactive Streamlit web application for cleaning, exploring, querying, and visualizing student exam marks from the bundled Student Performance dataset or any uploaded CSV/Excel marks file.
 
-Live app: <add link after deployment>
+Live app: https://student-marks-analysis-0.streamlit.app/
 
 ## Features
 
